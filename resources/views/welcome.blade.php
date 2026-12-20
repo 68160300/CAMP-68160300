@@ -8,6 +8,9 @@
 </head>
 <body>
 
+    <!-- พื้นหลังคลื่นและปูประดับ -->
+    <div class="beach-wave-bg"></div>
+
     <form action="#" method="post" enctype="multipart/form-data">
         <h1>Workshop#HTML-FORM</h1>
 
@@ -101,9 +104,7 @@
             birthdayInput.addEventListener("click", () => {
                 try {
                     birthdayInput.showPicker();
-                } catch (_) {
-                    // ข้ามหากเบราว์เซอร์บล็อกการเปิดซ้ำ
-                }
+                } catch (_) {}
             });
         }
     </script>
